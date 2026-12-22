@@ -1,7 +1,7 @@
 # it's shabi
 
 
-**Billie** is a [Website about her intro]() created for Hack Club program.
+**Billie** is a [Website about her intro](https://msdatahub58.github.io/Billie/) created for Hack Club program.
 
 
 ## Project Structure
