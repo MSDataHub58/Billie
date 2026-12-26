@@ -49,30 +49,36 @@ nav {
     align-items: center;
     padding: 5px;
 }
+.name {
+    margin: 20px;
+    padding-left: 20px;
+
+}
 
 /**main sec where i do all the stuff**/
 .main {
-    padding: 50px;
+    padding: 20px;
     display: flex;
-    flex-direction: column;
+    flex-direction: wrap;
 
 }
-.main-container {
+.main-content {
     display: flex;
     flex-direction: row;
+    
 }
 
 /**pictures section**/
 
 .pics {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     object-fit: cover;
     border: 2px solid var(--secondary-color);
     border-radius: 5px;
     width: fit-content;
     height: fit-content;
+    margin: 5px;
 }
 
 /**overview**/
@@ -80,13 +86,23 @@ nav {
 .overview {
     display: flex;
     flex-direction: column;
-    position: absolute;
-    right: 75vh;
-    top: 30vh;
     border-radius: 10px;
     height: 55vh;
     width: 40vh;
     font-size: small;
     border-color: var(--border-color);
+    margin: 5px;
 
+}
+
+.wtl {
+    display: flex;
+    flex-direction: column;
+    padding: 10px; 
+    background-color: var(--secondary-color); 
+    border-radius: 10px; 
+    width: 250px; 
+    height:148px; 
+    text-align: left;
+    margin: 5px;
 }
